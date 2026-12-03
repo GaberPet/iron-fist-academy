@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-28T14:13:48.731Z",
+ "generatedAt": "2026-12-03T05:04:23.190Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -291,8 +291,8 @@
    "id": "heihachi",
    "name": "Heihachi",
    "file": "characters/heihachi.json",
-   "hash": "12oieta",
-   "updatedAt": "2026-11-06T12:58:10.344Z",
+   "hash": "1li51qy",
+   "updatedAt": "2026-12-03T05:04:23.190Z",
    "addedAt": null,
    "counts": {
     "moves": 145,
@@ -304,7 +304,7 @@
     "movelist": 62119,
     "combos": 63506,
     "punishers": 58167,
-    "page": 62090
+    "page": 64266
    }
   },
   {
@@ -331,8 +331,8 @@
    "id": "jack-8",
    "name": "Jack-8",
    "file": "characters/jack-8.json",
-   "hash": "2uzosz",
-   "updatedAt": "2026-11-10T13:29:15.638Z",
+   "hash": "w1u4zq",
+   "updatedAt": "2026-12-03T05:04:23.190Z",
    "addedAt": null,
    "counts": {
     "moves": 199,
@@ -344,7 +344,7 @@
     "movelist": 63651,
     "combos": 61148,
     "punishers": 60808,
-    "page": 62092
+    "page": 64265
    }
   },
   {
@@ -731,8 +731,8 @@
    "id": "roger-jr",
    "name": "Roger Jr.",
    "file": "characters/roger-jr.json",
-   "hash": "1v5sn5a",
-   "updatedAt": "2026-11-28T14:13:48.731Z",
+   "hash": "rft2p3",
+   "updatedAt": "2026-12-03T05:04:23.190Z",
    "addedAt": "2026-11-17",
    "counts": {
     "moves": 131,
@@ -741,7 +741,7 @@
     "punishers": 0
    },
    "revisions": {
-    "movelist": 64131,
+    "movelist": 64264,
     "combos": 63737,
     "punishers": 63704,
     "page": 63909
