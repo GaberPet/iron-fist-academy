@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T05:04:23.190Z",
+ "generatedAt": "2026-12-04T05:58:26.756Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -731,8 +731,8 @@
    "id": "roger-jr",
    "name": "Roger Jr.",
    "file": "characters/roger-jr.json",
-   "hash": "rft2p3",
-   "updatedAt": "2026-12-03T05:04:23.190Z",
+   "hash": "16p4uwb",
+   "updatedAt": "2026-12-04T05:58:26.756Z",
    "addedAt": "2026-11-17",
    "counts": {
     "moves": 131,
@@ -741,7 +741,7 @@
     "punishers": 0
    },
    "revisions": {
-    "movelist": 64264,
+    "movelist": 64267,
     "combos": 63737,
     "punishers": 63704,
     "page": 63909
