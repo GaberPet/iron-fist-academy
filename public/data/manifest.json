@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T05:58:26.756Z",
+ "generatedAt": "2026-12-06T14:26:31.750Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -191,8 +191,8 @@
    "id": "devil-jin",
    "name": "Devil Jin",
    "file": "characters/devil-jin.json",
-   "hash": "shuedd",
-   "updatedAt": "2026-11-17T14:27:00.896Z",
+   "hash": "8bi5vq",
+   "updatedAt": "2026-12-06T14:26:31.750Z",
    "addedAt": null,
    "counts": {
     "moves": 141,
@@ -201,7 +201,7 @@
     "punishers": 17
    },
    "revisions": {
-    "movelist": 63657,
+    "movelist": 64284,
     "combos": 60625,
     "punishers": 61042,
     "page": 63700
@@ -311,8 +311,8 @@
    "id": "hwoarang",
    "name": "Hwoarang",
    "file": "characters/hwoarang.json",
-   "hash": "a6ggxu",
-   "updatedAt": "2026-11-02T13:31:16.380Z",
+   "hash": "fi5g0k",
+   "updatedAt": "2026-12-06T14:26:31.750Z",
    "addedAt": null,
    "counts": {
     "moves": 209,
@@ -321,7 +321,7 @@
     "punishers": 17
    },
    "revisions": {
-    "movelist": 63405,
+    "movelist": 64279,
     "combos": 59624,
     "punishers": 59238,
     "page": 63349
@@ -511,8 +511,8 @@
    "id": "lee",
    "name": "Lee",
    "file": "characters/lee.json",
-   "hash": "1bj5j4g",
-   "updatedAt": "2026-11-17T14:27:00.896Z",
+   "hash": "i5cn1q",
+   "updatedAt": "2026-12-06T14:26:31.750Z",
    "addedAt": null,
    "counts": {
     "moves": 156,
@@ -521,7 +521,7 @@
     "punishers": 21
    },
    "revisions": {
-    "movelist": 63410,
+    "movelist": 64278,
     "combos": 60975,
     "punishers": 48522,
     "page": 63696
@@ -731,8 +731,8 @@
    "id": "roger-jr",
    "name": "Roger Jr.",
    "file": "characters/roger-jr.json",
-   "hash": "16p4uwb",
-   "updatedAt": "2026-12-04T05:58:26.756Z",
+   "hash": "1lo25zj",
+   "updatedAt": "2026-12-06T14:26:31.750Z",
    "addedAt": "2026-11-17",
    "counts": {
     "moves": 131,
@@ -741,7 +741,7 @@
     "punishers": 0
    },
    "revisions": {
-    "movelist": 64267,
+    "movelist": 64280,
     "combos": 63737,
     "punishers": 63704,
     "page": 63909
@@ -751,8 +751,8 @@
    "id": "shaheen",
    "name": "Shaheen",
    "file": "characters/shaheen.json",
-   "hash": "ede69u",
-   "updatedAt": "2026-10-27T11:43:46.748Z",
+   "hash": "ksmdy0",
+   "updatedAt": "2026-12-06T14:26:31.750Z",
    "addedAt": null,
    "counts": {
     "moves": 90,
@@ -761,7 +761,7 @@
     "punishers": 11
    },
    "revisions": {
-    "movelist": 62465,
+    "movelist": 64273,
     "combos": 61820,
     "punishers": 32799,
     "page": 62112
@@ -811,8 +811,8 @@
    "id": "xiaoyu",
    "name": "Xiaoyu",
    "file": "characters/xiaoyu.json",
-   "hash": "1cudoay",
-   "updatedAt": "2026-11-02T13:31:16.380Z",
+   "hash": "193ktc8",
+   "updatedAt": "2026-12-06T14:26:31.750Z",
    "addedAt": null,
    "counts": {
     "moves": 175,
@@ -824,7 +824,7 @@
     "movelist": 63413,
     "combos": 61068,
     "punishers": 47950,
-    "page": 62115
+    "page": 64270
    }
   },
   {
