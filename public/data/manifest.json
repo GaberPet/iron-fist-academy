@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T14:26:31.750Z",
+ "generatedAt": "2026-12-07T17:01:56.404Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -491,8 +491,8 @@
    "id": "law",
    "name": "Law",
    "file": "characters/law.json",
-   "hash": "ywdsgl",
-   "updatedAt": "2026-11-11T12:44:22.472Z",
+   "hash": "hyqlwj",
+   "updatedAt": "2026-12-07T17:01:56.404Z",
    "addedAt": null,
    "counts": {
     "moves": 162,
@@ -501,7 +501,7 @@
     "punishers": 16
    },
    "revisions": {
-    "movelist": 63653,
+    "movelist": 64292,
     "combos": 62202,
     "punishers": 59241,
     "page": 62100
@@ -511,8 +511,8 @@
    "id": "lee",
    "name": "Lee",
    "file": "characters/lee.json",
-   "hash": "i5cn1q",
-   "updatedAt": "2026-12-06T14:26:31.750Z",
+   "hash": "478xkp",
+   "updatedAt": "2026-12-07T17:01:56.404Z",
    "addedAt": null,
    "counts": {
     "moves": 156,
@@ -521,7 +521,7 @@
     "punishers": 21
    },
    "revisions": {
-    "movelist": 64278,
+    "movelist": 64290,
     "combos": 60975,
     "punishers": 48522,
     "page": 63696
