@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T17:01:56.404Z",
+ "generatedAt": "2026-12-09T18:59:07.394Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -511,19 +511,19 @@
    "id": "lee",
    "name": "Lee",
    "file": "characters/lee.json",
-   "hash": "478xkp",
-   "updatedAt": "2026-12-07T17:01:56.404Z",
+   "hash": "113vkbt",
+   "updatedAt": "2026-12-09T18:59:07.394Z",
    "addedAt": null,
    "counts": {
     "moves": 156,
-    "combos": 129,
+    "combos": 133,
     "combosParsed": 128,
-    "punishers": 21
+    "punishers": 23
    },
    "revisions": {
     "movelist": 64290,
-    "combos": 60975,
-    "punishers": 48522,
+    "combos": 64308,
+    "punishers": 64309,
     "page": 63696
    }
   },
