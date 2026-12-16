@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T22:42:35.699Z",
+ "generatedAt": "2026-12-16T01:14:01.315Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -251,8 +251,8 @@
    "id": "fahkumram",
    "name": "Fahkumram",
    "file": "characters/fahkumram.json",
-   "hash": "1ptakrf",
-   "updatedAt": "2026-11-04T13:00:27.031Z",
+   "hash": "h32lzw",
+   "updatedAt": "2026-12-16T01:14:01.315Z",
    "addedAt": null,
    "counts": {
     "moves": 150,
@@ -261,7 +261,7 @@
     "punishers": 17
    },
    "revisions": {
-    "movelist": 63484,
+    "movelist": 64421,
     "combos": 60558,
     "punishers": 59236,
     "page": 62087
