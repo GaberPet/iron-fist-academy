@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-19T10:47:44.608Z",
+ "generatedAt": "2026-12-22T12:43:09.277Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -551,8 +551,8 @@
    "id": "leroy",
    "name": "Leroy",
    "file": "characters/leroy.json",
-   "hash": "17xmbsv",
-   "updatedAt": "2026-11-18T14:00:19.123Z",
+   "hash": "1kr3ljv",
+   "updatedAt": "2026-12-22T12:43:09.277Z",
    "addedAt": null,
    "counts": {
     "moves": 130,
@@ -561,7 +561,7 @@
     "punishers": 10
    },
    "revisions": {
-    "movelist": 63763,
+    "movelist": 64500,
     "combos": 62149,
     "punishers": 33306,
     "page": 62103
