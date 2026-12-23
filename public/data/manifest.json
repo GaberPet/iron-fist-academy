@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T12:43:09.277Z",
+ "generatedAt": "2026-12-23T12:20:31.747Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -471,8 +471,8 @@
    "id": "lars",
    "name": "Lars",
    "file": "characters/lars.json",
-   "hash": "1k8u0yl",
-   "updatedAt": "2026-10-27T17:28:27.303Z",
+   "hash": "1l8gmny",
+   "updatedAt": "2026-12-23T12:20:31.747Z",
    "addedAt": null,
    "counts": {
     "moves": 121,
@@ -481,7 +481,7 @@
     "punishers": 15
    },
    "revisions": {
-    "movelist": 62127,
+    "movelist": 64504,
     "combos": 59536,
     "punishers": 57730,
     "page": 62099
