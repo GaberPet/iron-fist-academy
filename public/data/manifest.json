@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T12:20:31.747Z",
+ "generatedAt": "2026-12-27T11:49:09.925Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -811,8 +811,8 @@
    "id": "xiaoyu",
    "name": "Xiaoyu",
    "file": "characters/xiaoyu.json",
-   "hash": "193ktc8",
-   "updatedAt": "2026-12-06T14:26:31.750Z",
+   "hash": "50lfam",
+   "updatedAt": "2026-12-27T11:49:09.925Z",
    "addedAt": null,
    "counts": {
     "moves": 175,
@@ -821,7 +821,7 @@
     "punishers": 13
    },
    "revisions": {
-    "movelist": 63413,
+    "movelist": 64639,
     "combos": 61068,
     "punishers": 47950,
     "page": 64270
