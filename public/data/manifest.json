@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T11:49:09.925Z",
+ "generatedAt": "2026-12-29T13:33:59.595Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -631,18 +631,18 @@
    "id": "nina",
    "name": "Nina",
    "file": "characters/nina.json",
-   "hash": "3l8k49",
-   "updatedAt": "2026-10-27T17:28:27.303Z",
+   "hash": "d17nae",
+   "updatedAt": "2026-12-29T13:33:59.595Z",
    "addedAt": null,
    "counts": {
     "moves": 191,
-    "combos": 102,
-    "combosParsed": 102,
+    "combos": 101,
+    "combosParsed": 101,
     "punishers": 20
    },
    "revisions": {
-    "movelist": 62022,
-    "combos": 60807,
+    "movelist": 64668,
+    "combos": 64641,
     "punishers": 61917,
     "page": 62107
    }
@@ -671,8 +671,8 @@
    "id": "paul",
    "name": "Paul",
    "file": "characters/paul.json",
-   "hash": "c1rz5m",
-   "updatedAt": "2026-11-24T15:54:41.617Z",
+   "hash": "i18q0w",
+   "updatedAt": "2026-12-29T13:33:59.595Z",
    "addedAt": null,
    "counts": {
     "moves": 143,
@@ -684,7 +684,7 @@
     "movelist": 63887,
     "combos": 60911,
     "punishers": 58529,
-    "page": 62109
+    "page": 64666
    }
   },
   {
@@ -811,8 +811,8 @@
    "id": "xiaoyu",
    "name": "Xiaoyu",
    "file": "characters/xiaoyu.json",
-   "hash": "50lfam",
-   "updatedAt": "2026-12-27T11:49:09.925Z",
+   "hash": "1c3j9uf",
+   "updatedAt": "2026-12-29T13:33:59.595Z",
    "addedAt": null,
    "counts": {
     "moves": 175,
@@ -821,7 +821,7 @@
     "punishers": 13
    },
    "revisions": {
-    "movelist": 64639,
+    "movelist": 64640,
     "combos": 61068,
     "punishers": 47950,
     "page": 64270
