@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-29T13:33:59.595Z",
+ "generatedAt": "2027-01-01T13:41:29.513Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -231,8 +231,8 @@
    "id": "eddy",
    "name": "Eddy",
    "file": "characters/eddy.json",
-   "hash": "1byz9ve",
-   "updatedAt": "2026-10-27T17:28:27.303Z",
+   "hash": "rfj9th",
+   "updatedAt": "2027-01-01T13:41:29.513Z",
    "addedAt": null,
    "counts": {
     "moves": 152,
@@ -244,7 +244,7 @@
     "movelist": 61870,
     "combos": 59573,
     "punishers": 60971,
-    "page": 63357
+    "page": 64692
    }
   },
   {
@@ -471,8 +471,8 @@
    "id": "lars",
    "name": "Lars",
    "file": "characters/lars.json",
-   "hash": "1l8gmny",
-   "updatedAt": "2026-12-23T12:20:31.747Z",
+   "hash": "i11ocj",
+   "updatedAt": "2027-01-01T13:41:29.513Z",
    "addedAt": null,
    "counts": {
     "moves": 121,
@@ -481,7 +481,7 @@
     "punishers": 15
    },
    "revisions": {
-    "movelist": 64504,
+    "movelist": 64691,
     "combos": 59536,
     "punishers": 57730,
     "page": 62099
