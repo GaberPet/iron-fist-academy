@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T13:41:29.513Z",
+ "generatedAt": "2027-01-02T12:15:46.812Z",
  "source": {
   "name": "Wavu Wiki",
   "url": "https://wavu.wiki",
@@ -191,8 +191,8 @@
    "id": "devil-jin",
    "name": "Devil Jin",
    "file": "characters/devil-jin.json",
-   "hash": "8bi5vq",
-   "updatedAt": "2026-12-06T14:26:31.750Z",
+   "hash": "kmub02",
+   "updatedAt": "2027-01-02T12:15:46.812Z",
    "addedAt": null,
    "counts": {
     "moves": 141,
@@ -201,7 +201,7 @@
     "punishers": 17
    },
    "revisions": {
-    "movelist": 64284,
+    "movelist": 64710,
     "combos": 60625,
     "punishers": 61042,
     "page": 63700
@@ -731,8 +731,8 @@
    "id": "roger-jr",
    "name": "Roger Jr.",
    "file": "characters/roger-jr.json",
-   "hash": "1lo25zj",
-   "updatedAt": "2026-12-06T14:26:31.750Z",
+   "hash": "3e5aip",
+   "updatedAt": "2027-01-02T12:15:46.812Z",
    "addedAt": "2026-11-17",
    "counts": {
     "moves": 131,
@@ -741,7 +741,7 @@
     "punishers": 0
    },
    "revisions": {
-    "movelist": 64280,
+    "movelist": 64709,
     "combos": 63737,
     "punishers": 63704,
     "page": 63909
